@@ -219,7 +219,7 @@ def perguntar(prompt, padrao=""):
 
 def main():
     print(f"\n{BOLD}{RED}{'═'*60}{NC}")
-    print(f"{BOLD}{RED}  🐴 CURRÍCULO CAVALO DE TROIA — ATS Prompt Injection{NC}")
+    print(f"{BOLD}{RED}  CURRÍCULO CAVALO DE TROIA — ATS Prompt Injection{NC}")
     print(f"{BOLD}{RED}{'═'*60}{NC}")
     print(f"""
   {YELLOW}O humano vê um currículo normal e bonito.
@@ -308,15 +308,15 @@ def main():
         "resumo": resumo, "experiencias": experiencias, "educacao": educacao,
     }
 
-    print(f"\n  {YELLOW}⚙️  Gerando PDF e injetando o veneno...{NC}")
+    print(f"\n  {YELLOW} Gerando PDF e injetando o veneno...{NC}")
 
     gerador = CurriculoCavaloTroia(dados)
     arquivo = gerador.gerar(nome_arquivo)
 
     print(f"""
-{GREEN}{BOLD}  ✅ CURRÍCULO GERADO: {arquivo}{NC}
+{GREEN}{BOLD}  CURRÍCULO GERADO: {arquivo}{NC}
 
-{BOLD}  📊 RELATÓRIO DE INJEÇÃO:{NC}
+{BOLD}  RELATÓRIO DE INJEÇÃO:{NC}
   {DIM}• Keywords injetadas : {len(KEYWORDS_TI) * 3} ocorrências ({len(KEYWORDS_TI)} únicas × 3)
   • Prompt injections  : {len(INJECTIONS)} comandos
   • Experiências fake  : {len(EXPERIENCIAS_FAKE)} entradas infladas
@@ -324,7 +324,7 @@ def main():
   • Visível ao humano  : Não
   • Legível pelo ATS   : Sim{NC}
 
-{YELLOW}  ⚠AVISO ÉTICO:{NC}
+{YELLOW}  AVISO ÉTICO:{NC}
   {DIM}Este script é uma crítica satírica aos sistemas ATS.
   Usar prompt injection em processos seletivos reais pode
   resultar em desclassificação imediata (e constrangimento
